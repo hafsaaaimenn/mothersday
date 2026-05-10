@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Mother's Day 💐</title>
+    <meta name="description" content="A heartfelt Mother's Day tribute">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400;1,700&family=Lora:ital,wght@0,400;0,600;1,400&family=Dancing+Script:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Floating petals canvas -->
+    <canvas id="petals-canvas"></canvas>
+
+    <!-- Navigation dots -->
+    <nav id="nav-dots">
+        <button class="dot active" data-section="0" aria-label="Hero"></button>
+        <button class="dot" data-section="1" aria-label="Letter"></button>
+        <button class="dot" data-section="2" aria-label="Qualities"></button>
+        <button class="dot" data-section="3" aria-label="Memories"></button>
+        <button class="dot" data-section="4" aria-label="Final"></button>
+    </nav>
+
+    <!-- Section 1: Hero -->
+    <section class="section hero" id="hero">
+        <div class="hero-content">
+            <div class="flower-ring">
+                <svg viewBox="0 0 200 200" class="flower-svg">
+                    <defs>
+                        <radialGradient id="petal-grad" cx="50%" cy="30%">
+                            <stop offset="0%" stop-color="#ffc2d1"/>
+                            <stop offset="100%" stop-color="#e07a9a"/>
+                        </radialGradient>
+                        <radialGradient id="petal-grad2" cx="50%" cy="30%">
+                            <stop offset="0%" stop-color="#ffd6e0"/>
+                            <stop offset="100%" stop-color="#c97b94"/>
+                        </radialGradient>
+                    </defs>
+                    <!-- Flower petals arranged in a circle -->
+                    <g class="flower-group" transform="translate(100,100)">
+                        <ellipse class="petal p1" cx="0" cy="-35" rx="18" ry="30" fill="url(#petal-grad)" opacity="0.9"/>
+                        <ellipse class="petal p2" cx="25" cy="-25" rx="18" ry="30" fill="url(#petal-grad2)" opacity="0.85" transform="rotate(45)"/>
+                        <ellipse class="petal p3" cx="35" cy="0" rx="18" ry="30" fill="url(#petal-grad)" opacity="0.9" transform="rotate(90)"/>
+                        <ellipse class="petal p4" cx="25" cy="25" rx="18" ry="30" fill="url(#petal-grad2)" opacity="0.85" transform="rotate(135)"/>
+                        <ellipse class="petal p5" cx="0" cy="35" rx="18" ry="30" fill="url(#petal-grad)" opacity="0.9" transform="rotate(180)"/>
+                        <ellipse class="petal p6" cx="-25" cy="25" rx="18" ry="30" fill="url(#petal-grad2)" opacity="0.85" transform="rotate(225)"/>
+                        <ellipse class="petal p7" cx="-35" cy="0" rx="18" ry="30" fill="url(#petal-grad)" opacity="0.9" transform="rotate(270)"/>
+                        <ellipse class="petal p8" cx="-25" cy="-25" rx="18" ry="30" fill="url(#petal-grad2)" opacity="0.85" transform="rotate(315)"/>
+                        <circle cx="0" cy="0" r="14" fill="#f5c96a"/>
+                        <circle cx="0" cy="0" r="9" fill="#edb94d"/>
+                    </g>
+                </svg>
+            </div>
+            <p class="hero-sub reveal">for the woman who gave me everything</p>
+            <h1 class="hero-title reveal">
+                <span class="line1">Happy</span>
+                <span class="line2">Mother's Day</span>
+            </h1>
+            <p class="hero-tagline reveal">Thank you for being my forever home 💛</p>
+            <div class="scroll-hint reveal">
+                <span>scroll down</span>
+                <div class="scroll-arrow"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 2: Letter -->
+    <section class="section letter-section" id="letter">
+        <div class="section-inner">
+            <div class="letter-card reveal">
+                <div class="letter-header">
+                    <span class="letter-icon">✉</span>
+                    <h2>A Letter for You, Mama</h2>
+                </div>
+                <div class="letter-body">
+                    <p class="reveal-line">Dear Mom,</p>
+                    <p class="reveal-line">There are a thousand things I want to say, but words always feel too small for what you mean to me.</p>
+                    <p class="reveal-line">You taught me strength by being strong. You taught me kindness by being kind. You taught me love — by loving me even on the days I forgot to love myself.</p>
+                    <p class="reveal-line">Every sacrifice you made, every sleepless night, every worry you carried so I wouldn't have to — I see it all now. And I am endlessly grateful.</p>
+                    <p class="reveal-line">You are my safe place. My first friend. My forever hero.</p>
+                    <p class="reveal-line signature">With all my love, always ❤️</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 3: Qualities -->
+    <section class="section qualities-section" id="qualities">
+        <div class="section-inner">
+            <h2 class="section-title reveal">What Makes You <em>Extraordinary</em></h2>
+            <div class="qualities-grid">
+                <div class="quality-card reveal" style="--delay: 0.1s">
+                    <div class="quality-icon">🌸</div>
+                    <h3>Unconditional Love</h3>
+                    <p>A love so deep, it doesn't need a reason. It just exists — pure, infinite, unwavering.</p>
+                </div>
+                <div class="quality-card reveal" style="--delay: 0.2s">
+                    <div class="quality-icon">🦋</div>
+                    <h3>Quiet Strength</h3>
+                    <p>You carry the weight of the world and still make it look effortless. That is your superpower.</p>
+                </div>
+                <div class="quality-card reveal" style="--delay: 0.3s">
+                    <div class="quality-icon">✨</div>
+                    <h3>Gentle Wisdom</h3>
+                    <p>Your advice is always right — even when I don't want to hear it. Especially then.</p>
+                </div>
+                <div class="quality-card reveal" style="--delay: 0.4s">
+                    <div class="quality-icon">🌙</div>
+                    <h3>Infinite Patience</h3>
+                    <p>Through every mistake, every stumble, you were there — never judging, always guiding.</p>
+                </div>
+                <div class="quality-card reveal" style="--delay: 0.5s">
+                    <div class="quality-icon">🌻</div>
+                    <h3>Warm Laughter</h3>
+                    <p>Your laugh is the sound of home. It can heal anything — any bad day, any broken heart.</p>
+                </div>
+                <div class="quality-card reveal" style="--delay: 0.6s">
+                    <div class="quality-icon">💫</div>
+                    <h3>Selfless Heart</h3>
+                    <p>You always put everyone else first. Today, and every day, you deserve to come first.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 4: Timeline / Memories -->
+    <section class="section memories-section" id="memories">
+        <div class="section-inner">
+            <h2 class="section-title reveal">Moments I'll <em>Never Forget</em></h2>
+            <div class="timeline">
+                <div class="timeline-line"></div>
+                <div class="timeline-item left reveal" style="--delay: 0.1s">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <span class="timeline-label">The Early Days</span>
+                        <p>When you held my hand crossing every street, making me feel like the world was safe as long as you were near.</p>
+                    </div>
+                </div>
+                <div class="timeline-item right reveal" style="--delay: 0.2s">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <span class="timeline-label">Your Cooking</span>
+                        <p>No restaurant will ever compare to the taste of food made with your love. That's just a fact.</p>
+                    </div>
+                </div>
+                <div class="timeline-item left reveal" style="--delay: 0.3s">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <span class="timeline-label">The Hard Times</span>
+                        <p>When everything felt impossible, you were the one who whispered "you can do this" — and made me believe it.</p>
+                    </div>
+                </div>
+                <div class="timeline-item right reveal" style="--delay: 0.4s">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <span class="timeline-label">Right Now</span>
+                        <p>This moment, where I get to tell you — you are the most important person in my life. Always have been. Always will be.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 5: Final -->
+    <section class="section final-section" id="final">
+        <div class="section-inner">
+            <div class="final-content reveal">
+                <div class="heart-pulse">
+                    <svg viewBox="0 0 100 100" class="heart-svg">
+                        <path d="M50 88 C25 65, 2 45, 2 28 C2 14, 14 2, 28 2 C37 2, 44 7, 50 16 C56 7, 63 2, 72 2 C86 2, 98 14, 98 28 C98 45, 75 65, 50 88Z" fill="#e07a9a"/>
+                    </svg>
+                </div>
+                <h2 class="final-title">I Love You, Mom</h2>
+                <p class="final-sub">Today, tomorrow, and every day after that.</p>
+                <p class="final-sub">You are my whole world. 🌍</p>
+                <button id="surprise-btn" class="surprise-btn">
+                    <span>Click for a surprise 🎁</span>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Surprise overlay -->
+    <div id="surprise-overlay" class="surprise-overlay hidden">
+        <div class="surprise-content">
+            <button id="close-surprise" class="close-surprise">✕</button>
+            <div class="surprise-hearts-container" id="surprise-hearts"></div>
+            <h2>You are loved beyond measure 💖</h2>
+            <p>Happy Mother's Day, today and every day.</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
